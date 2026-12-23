@@ -1,5 +1,13 @@
 # Reproducible Runbook
 
+**Revised comparisons and Figures 1-6:** follow the [combined release
+instructions](README.md#reproduce-the-revised-results). The [supplement](supplement/)
+contains the additional derived data, reconstruction scripts and simulation
+requirements. Check the unmodified distribution with `python -B verify_files.py`.
+
+The commands below document the **reference analysis**. Run them in a copy:
+they write earlier outputs to `generated/` and can replace its file manifest.
+
 ## Environment
 
 Use Python 3.12.10 (tested). Install requirements.txt in a separate environment.
@@ -9,6 +17,11 @@ for the local checks. Numba 0.67.0 and h5py 3.16.0 support the additional
 component-observable and mapped-power diagnostics.
 Changing graph/runtime versions requires rechecking graph and edge-order
 hashes before claiming bytewise replay.
+
+On Windows, use a short extraction path. If Numba reports a missing
+temporary cache file under a long path, set `NUMBA_CACHE_DIR` to a short
+writable directory outside the archive before starting Python.
+Run the reference rebuild in an extracted copy without a Git directory.
 
 All plotting and table scripts accept --data-root, --config and --output.
 Paths inside config/reproduction.json are relative to --data-root, not to

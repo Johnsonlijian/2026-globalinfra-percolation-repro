@@ -1,6 +1,6 @@
 {
-  "title": "Reproducibility package: unsafe-side decision errors in infrastructure robustness screening",
-  "description": "Code, configuration, derived tables, generated figures and provenance records for the revised study of analytical percolation thresholds used as infrastructure robustness screens. The package contains the finite-network estimator with exact endpoint evaluation, finite degree-preserving controls, the external city-holdout evaluation, response-definition checks, control ladders and figure/table builders. Raw third-party source archives are not redistributed; retrieval locations, versions and use conditions are recorded in DATASETS_AND_LINKS.csv, and the non-sensitive derived outputs needed to regenerate the reported tables and figures are included.",
+  "title": "Code and derived data for When percolation approximations reverse screening decisions in finite infrastructure networks",
+  "description": "This software archive compares percolation approximations with finite-graph connectivity calculations. It includes the reference analysis (v1.1.1-r215, DOI 10.5281/zenodo.22971494) and a supplement for the revised study. The supplement contains estimates for 426 regenerated controls, bootstrap counts and peak estimates for Tables S31 and S32, and scripts to reproduce the paired comparisons, decision examples and six figures from derived inputs. Start with the root README and the supplement directory. Repeating simulations requires matching graph snapshots. Third-party raw networks are not redistributed. See LICENSE and DATASETS_AND_LINKS.csv for terms and provenance.",
   "creators": [
     {
       "name": "Ren, Lijian",
@@ -12,7 +12,7 @@
   "upload_type": "software",
   "access_right": "open",
   "license": "mit",
-  "version": "v1.1.1-r215",
+  "version": "v1.2.0-r231",
   "language": "eng",
   "keywords": [
     "percolation",
@@ -20,7 +20,8 @@
     "spatial networks",
     "infrastructure networks",
     "reliability screening",
-    "model-form error",
+    "approximation error",
+    "finite networks",
     "reproducible research"
   ],
   "related_identifiers": [

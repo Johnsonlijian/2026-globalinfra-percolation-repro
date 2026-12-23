@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "Cite this public software and derived-data release when reproducing the analysis."
-title: "Reproducibility package: unsafe-side decision errors in infrastructure robustness screening"
+title: "Code and derived data for When percolation approximations reverse screening decisions in finite infrastructure networks"
 type: software
-version: "v1.1.1-r215"
-date-released: "2026-09-26"
+version: "v1.2.0-r231"
+date-released: "2026-12-23"
 authors:
   - family-names: REN
     given-names: Lijian
@@ -19,5 +19,5 @@ license: MIT
 keywords:
   - infrastructure networks
   - percolation
-  - model-form error
+  - approximation error
   - reproducibility
